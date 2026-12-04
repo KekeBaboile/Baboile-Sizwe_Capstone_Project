@@ -1,7 +1,7 @@
 # WITLE ACADEMY CAPSTONE PROJECT: SIZWE COFFEE (PTY) LTD
-## Deliverable 01: Entity Relationship Diagram (ERD) & Data Architecture Specification
+## Deliverable 01: Entity Relationship Diagram (ERD) 
 
-**Student / Author:** Keketso Ashley Baboile  
+**Student:** Keketso Ashley Baboile  
 **Date:** December 2026  
 **Repository Folder:** `01_ERD/`  
 
