@@ -1,13 +1,12 @@
 # WITLE ACADEMY CAPSTONE PROJECT: SIZWE COFFEE (PTY) LTD
-## Deliverable 01: Entity Relationship Diagram (ERD) 
+## Entity Relationship Diagram (ERD) 
 
 **Student:** Keketso Ashley Baboile  
 **Date:** December 2026  
-**Repository Folder:** `01_ERD/`  
 
 ---
 
-### 1. Architectural Overview & Schema Design
+### 1. Overview 
 
 The Sizwe Coffee relational database is structured as a Star-like Data Warehouse Schema centered around customer order fulfillment and commercial financial ledgering. The architecture separates core entity dimensions (`sizwe_customers`) from transaction line items (`sizwe_sales_lines`), header orders (`sizwe_sales_orders`), credit financial ledgers (`sizwe_ar_ledger`), and commercial investment tables (`sizwe_listing_fees`, `sizwe_trade_promotions`).
 
