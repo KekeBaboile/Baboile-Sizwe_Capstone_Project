@@ -2,7 +2,6 @@
 -- WITLE ACADEMY CAPSTONE PROJECT: SIZWE COFFEE (PTY) LTD
 -- DESCRIPTION: Phase 1 to Phase 4 SQL Diagnostic & Scenario Queries
 -- STUDENT: Keketso Ashley Baboile
--- TARGET ENGINE: Databricks SQL / Apache Spark SQL
 -- =============================================================================
 
 -- -----------------------------------------------------------------------------
