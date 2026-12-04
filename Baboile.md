@@ -1,7 +1,6 @@
-# Sizwe Coffee (Pty) Ltd - Financial Analytics Capstone Project
-**Witle Academy Capstone Repository** | **Student Submission**  
+# Sizwe Coffee (Pty) Ltd - Financial Analytics Project  
 **Repository Name:** `Baboile_Sizwe_Capstone`  
-**Author:** Keketso Ashley Baboile  
+**Student:** Keketso Ashley Baboile  
 
 ---
 
@@ -32,43 +31,5 @@ This project provides an empirical, data-driven diagnosis of FY2025 performance 
 ### Phase 4: R5 Million Strategic Capital Allocation Model
 * Deploying R5 million into **Subscription Expansion** yields **R5 768 000,00 in net profit** with a **0,87-year payback (10,4 months)**, outperforming Wholesale Expansion (**R4 082 400,00 net profit**, **1,22-year payback**).
 * Automated direct debit collection in Subscription eliminates working capital lockups and DSO risks.
-
 ---
 
-## Repository Structure & Deliverables Index
-
-```text
-Baboile_Sizwe_Capstone/
-│
-├── 01_ERD/
-│   └── 01_ERD_documentation.md   ← Entity Relationship Diagram & Schema Specification
-│
-├── 02_analysis.sql              ← Consolidated SQL query script (Phases 1-4)
-├── 03_analysis.ipynb            ← Executed Databricks / PySpark Jupyter Notebook
-├── 04_model.xlsx                ← Multi-tab Financial Model & Capital Allocation ROI
-├── 05_pack.pbix                 ← Supporting Power BI Executive Dashboard
-├── 06_board_paper.docx          ← Formal Board Memorandum (Word document)
-├── 06_board_paper.pdf           ← Formal Board Memorandum (PDF document)
-├── 07_presentation.pdf          ← 15-Minute Panel Presentation Pitch Deck
-├── 07_speaker_notes.docx        ← Spoken Presentation Script for Online Delivery
-├── 07_speaker_notes.pdf         ← Spoken Presentation Script (PDF format)
-└── README.md                    ← Repository Documentation & Overview
-```
-
----
-
-## Technical Environment
-
-* **Databricks SQL & PySpark**: High-volume transaction analysis and control total reconciliation.
-* **Microsoft Excel**: Multi-tab financial scenario model (`04_model.xlsx`).
-* **Microsoft Word & Power BI**: Executive reporting and interactive dashboards.
-* **Python 3.12**: Openpyxl, PySpark, ReportLab.
-
----
-
-## Author
-
-* **Author:** Keketso Ashley Baboile
-* **Course:** Witle Academy Data Analytics Capstone
-* **Company:** Sizwe Coffee (Pty) Ltd
-* **Date:** December 2026
